@@ -1,46 +1,79 @@
-# Hola, soy Pablo Carnero Araujo 👋
+<div align="center">
 
-Soy Desarrollador de Aplicaciones Web (DAW). Me gusta construir aplicaciones desde dentro, por lo que disfruto mucho más trabajando en la parte de **backend**, lógica de servidor y gestión de bases de datos, aunque también me defiendo en el desarrollo frontend.
+👋 ¡Hola! Soy Pablo Carnero Araujo
+💻 Web Application Developer | Backend Enthusiast
 
-Actualmente sigo mejorando mis conocimientos en desarrollo web, arquitectura backend y dando mis primeros pasos en **ciberseguridad**.
+Construyendo aplicaciones, aprendiendo nuevas tecnologías y explorando el mundo de la ciberseguridad.
 
----
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,100:2563eb&height=120&section=header&text=Welcome%20to%20my%20GitHub&fontSize=30&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-### 🛠️ Tecnologías y herramientas
+</div>
 
-**Backend y Bases de Datos**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=flat&logo=oracle&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+🧑‍💻 Sobre mí
+🎓 Técnico Superior en Desarrollo de Aplicaciones Web (DAW).
+⚙️ Especial interés en el desarrollo backend y la lógica de servidor.
+🗄️ Me gusta trabajar con bases de datos y desarrollar aplicaciones desde dentro.
+🌐 También tengo conocimientos de desarrollo frontend.
+🔐 Actualmente explorando y aprendiendo sobre ciberseguridad.
+🚀 Siempre buscando nuevos retos y tecnologías que aprender.
+🛠️ Tech Stack
+⚙️ Backend & Database
 
-**Frontend**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+<div align="left">
+<img src="https://skillicons.dev/icons?i=java,php,js,mysql,oracle&theme=dark" />
+</div>
 
-**Herramientas y Entornos**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=flat&logo=apache-netbeans-ide&logoColor=white)
-![Oracle SQL Developer](https://img.shields.io/badge/Oracle%20SQL%20Developer-F80000?style=flat&logo=oracle&logoColor=white)
+🎨 Frontend
 
----
+<div align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+</div>
 
-### 💻 Proyectos
+🔧 Tools & IDEs
 
-*(Actualmente estoy preparando y subiendo mis repositorios. Aquí irán mis proyectos principales)*
+<div align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" />
+</div>
 
-- **Proyecto 1** – Breve descripción de lo que hace la aplicación. [Ver repositorio](https://github.com/Pabloo1905)
-- **Proyecto 2** – Breve descripción de lo que hace la aplicación. [Ver repositorio](https://github.com/Pabloo1905)
-- **Proyecto 3** – Breve descripción de lo que hace la aplicación. [Ver repositorio](https://github.com/Pabloo1905)
+🌱 Actualmente aprendiendo
 
----
+<div align="center">
 
-### 📫 Contacto
+Área	Objetivo
+⚙️ Backend	Mejorar la arquitectura y organización del código
+🗄️ Bases de datos	Profundizar en SQL y gestión de datos
+🔐 Ciberseguridad	Aprender fundamentos de seguridad informática
+🌐 Desarrollo web	Seguir mejorando mis habilidades full stack
 
-Si quieres contactar conmigo para alguna oportunidad o proyecto, puedes escribirme por correo o ver mi código en GitHub:
+</div>
 
-[![Gmail](https://img.shields.io/badge/Gmail-pabloaraujo1905@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:pabloaraujo1905@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Pabloo1905-181717?style=flat&logo=github&logoColor=white)](https://github.com/Pabloo1905)
+🚀 Mis proyectos
+
+<div align="center">
+
+En construcción... 🏗️
+
+Estoy preparando nuevos proyectos para compartirlos próximamente.
+
+Stay tuned!
+
+</div>
+
+📫 Conecta conmigo
+
+<div align="center">
+
+<a href="mailto:pabloaraujo1905@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/Pabloo1905">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=100&section=footer" width="100%" />
+
+¡Gracias por visitar mi perfil! 👋
+
+</div>
